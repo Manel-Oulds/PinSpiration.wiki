@@ -9,8 +9,7 @@ Live website: <a href="#"> PinSpiration </a> (Coming soon )
 <li><a href="#"> Schema </a></li>
 <li><a href="#"> Sample State </a></li>
 <li><a href="#"> Frontend routes and components  </a></li>
-[Backend routes](https://github.com/RohanM2000/Shogi/wiki/Backend-Routes)
-<li><a href="#"> PinSpiration </a></li>
+<li><a href="#"> Backend routes</a></li>
 </ul>
 
 
