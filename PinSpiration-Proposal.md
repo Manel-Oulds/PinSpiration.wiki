@@ -5,11 +5,11 @@ Welcome to the PinSpiration wiki!
 
 <h1> PinSpiration Design Documents </h1>
 <ul> 
-<li><a href="#"> Feature List </a></li>
-<li><a href="#"> Schema </a></li>
-<li><a href="#"> Sample State </a></li>
-<li><a href="#"> Frontend routes and components  </a></li>
-<li><a href="#"> Backend routes</a></li>
+<li><a href="https://github.com/Manel-Oulds/PinSpiration/wiki/Feature-List"> Feature List </a></li>
+<li><a href="https://github.com/Manel-Oulds/PinSpiration/wiki/schema"> Schema </a></li>
+<li><a href="https://github.com/Manel-Oulds/PinSpiration/wiki/Sample-State"> Sample State </a></li>
+<li><a href="https://github.com/Manel-Oulds/PinSpiration/wiki/Frontend-routes-and-components"> Frontend routes and components  </a></li>
+<li><a href="https://github.com/Manel-Oulds/PinSpiration/wiki/Backend-routes"> Backend routes</a></li>
 </ul>
 
 
