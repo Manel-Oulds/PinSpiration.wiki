@@ -148,7 +148,7 @@
    errors: {
 	userErrors: ["Username/ Password can't be blank"],
 	sessionErrors: ["Username/ Password incorrect"],
-	pinErrors: ["Title can't be blank"]
+	pinErrors: ["Title can't be blank"],
 	boardErrors: ["Title can't be blank"]
 
 
