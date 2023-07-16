@@ -56,7 +56,7 @@ belongs_to:
 has_many:
 * pins
 
-#Followers
+# Followers
 
 id | integer | not null, primary key
 -- | -- | --
@@ -68,7 +68,7 @@ update_at | datetime | not null
 belongs_to: 
 * user
 
-#Comments
+# Comments
 
 id | integer | not null, primary key
 -- | -- | --
@@ -82,7 +82,7 @@ belongs_to:
 * user
 * pin
 
-#likes
+# Likes
 
 id | integer | not null, primary key
 -- | -- | --
