@@ -1,4 +1,8 @@
-javascript... {
+# Sample State
+
+
+```javascript
+{
    entities: {
      users: {
        1: {
