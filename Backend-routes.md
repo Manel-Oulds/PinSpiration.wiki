@@ -28,3 +28,8 @@
 ## likes 
 * POST /api/likes - Add a like
 * DELETE /api/likes/:like_id - Unlike
+
+## comments 
+* POST /api/comments - Create a comment
+* DELETE /api/comments/:comment_id - Delete a comment 
+* Edit /api/comments/:comment_id - Edit a comment
