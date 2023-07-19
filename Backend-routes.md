@@ -24,3 +24,7 @@
 * POST /api/boards - create board
 * PATCH /api/boards/:board_id - edit board
 * DELETE /api/boards/:board_id - delete board
+
+## likes 
+* POST /api/likes - Add a like
+* DELETE /api/likes/:like_id - Unlike
