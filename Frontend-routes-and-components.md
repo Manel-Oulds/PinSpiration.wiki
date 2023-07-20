@@ -1,55 +1,55 @@
-# Logged Out
-## /
+###  Logged Out
+ - `/`
 
-* Splash
+   - `Splash`
 
 
-## /login
+- `/login`
 
-* SignInForm
+   - `SignInForm`
 
-## /signup
+- `/signup`
 
-* SignUpForm
+   - `SignUpForm`
 
-#  Logged In
+###   Logged In
 
-## /home
+- `/home`
 
-* PinsIndex
-* PinsIndexItem
+   - `PinsIndex`
+   - `PinsIndexItem`
 
-## /users/:userId
+- `/users/:userId`
 
-* Profile
-* Follows
-* BoardsIndex
-* BoardsIndexItem
-* PinsIndex
-* PinsIndexItem
+   - `Profile`
+   - `Follows`
+   - `BoardsIndex`
+   - `BoardsIndexItem`
+   - `PinsIndex`
+   - `PinsIndexItem`
 
-## /boards/new
+- `/boards/new`
 
-* NewBoardForm
+   - `NewBoardForm`
 
-## /boards/:boardId
+- `/boards/:boardId`
 
-* ShowBoard
+   - `ShowBoard`
 
-## /boards/:boardId/edit
+- `/boards/:boardId/edit`
 
-* EditBoardForm
+   - `EditBoardForm`
 
-## /pins/new
+- `/pins/new`
 
-* NewPinForm
+   - `NewPinForm`
 
-## /pins/:pinId
+- `/pins/:pinId`
 
-* ShowPin
-* ShowPinLikes
-* ShowPinComments
+   - `ShowPin`
+   - `ShowPinLikes`
+   - `ShowPinComments`
 
-## /pins/:pinId/edit
+- `/pins/:pinId/edit`
 
-* EditPinForm
+   - `EditPinForm`
