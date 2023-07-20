@@ -2,7 +2,7 @@
 
 column name | data type | details
 -- | -- | --
-id | integer | not null, primary key
+`id` | integer | not null, primary key
 `username` | string | not null, indexed, unique
 `birthdate` | date  | not null
 `password_digest` | string | not null
