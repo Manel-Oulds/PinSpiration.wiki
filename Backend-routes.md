@@ -1,5 +1,5 @@
 # HTML
-`GET /` - StaticPagesController#root
+`GET / - StaticPagesController#frontend_index`
 
 # API Endpoints
 
