@@ -39,36 +39,31 @@
            id: 1,
            title: "Eiffel Tower",
            description: "Paris", 
-           userId: 1,
-           boardId: 1
+           userId: 1
        },
        2: {
            id: 2,
            title: "Zoo",
            description: "zoo and amusement park, Italy", 
-           userId: 2,
-           boardId: 2
+           userId: 2
        },
        3: {
            id: 3,
            title: "Chocolate",
            description: "Best Belgian chocolate with complex flavor", 
-           userId: 3,
-           boardId: 3
+           userId: 3
        }
      },
      boards: {
         1: {
            id: 1,
            name: "Yammy!! My best recipes ",
-           ownerId: 1,
-           pins: [1,2]
+           ownerId: 1
         },
         2: {
            id: 2,
            name: "Vacation ",
-           ownerId: 2,
-           pins: [3]
+           ownerId: 2
         },
      },
      followers: {
@@ -89,7 +84,7 @@
            followId: 3
         }
      },
-     Comments: {
+     comments: {
         1: {
            id: 1,
            userId: 2,
@@ -111,8 +106,7 @@
            pinId: 3
         }
      },
-
-     Likes: {
+     likes: {
         1: {
            id: 1,
            userId: 2,
