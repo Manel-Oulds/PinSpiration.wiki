@@ -53,8 +53,8 @@ has_many:
 column name | data type | details
 -- | -- | --
 `id` | integer | not ull, indexed
-`follower_id` | integer | not null, indexed, foreign_key
-`follewee_id` | integer | not null, indexed, foreign_key
+`follower_id` | integer | not null, indexed
+`follewee_id` | integer | not null, indexed
 `created_at` | datetime | not null
 `update_at` | datetime | not null
 
