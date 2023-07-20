@@ -9,7 +9,7 @@
            id: 1,
            username: "user1",
            email: "user1@gmail.com",
-           age: 25,
+           birthdate: "01-01-1999",
            pins: [3,5],
            boards: [2],
            follows: [1, 3]
@@ -19,7 +19,7 @@
            id: 2,
            username: "Loulou",
            email: "loulou@gmail.com",
-           age: 18,
+           birthdate: "02-11-2002",
            pins: [3,5],
            boards: [1],
            follows: [3]
@@ -29,7 +29,7 @@
            id: 3,
            username: "Meli",
            email: "meli@gmail.com",
-           age: 38,
+           birthdate: "02-01-1992",
            pins: [6],
            boards: [],
            follows: [2]
