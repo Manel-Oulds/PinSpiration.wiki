@@ -11,9 +11,9 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-index on: `username`, unique:true
-index on: `email`, unique:true
-index on: `session_token`, unique:true
++ index on: `username`, unique:true
++ index on: `email`, unique:true
++ index on: `session_token`, unique:true
 
 has_many: 
 * pins
@@ -35,7 +35,7 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-index on: `user_id`, unique:true
++ index on: `user_id`, unique:true
 
 belongs_to:
 * user 
@@ -52,7 +52,7 @@ column name | data type | details
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
-index on: `owner_id`, unique:true
++ index on: `owner_id`, unique:true
 
 belongs_to:
 * user
@@ -70,8 +70,8 @@ column name | data type | details
 `created_at` | datetime | not null
 `update_at` | datetime | not null
 
-index on: `follower_id`
-index on: `followee_id`
++ index on: `follower_id`
++ index on: `followee_id`
 
 belongs_to: 
 * user
@@ -86,8 +86,8 @@ column name | data type | details
 `created_at` | datetime | not null
 `update_at` | datetime | not null
 
-index on: `board_id`
-index on: `pin_id`
++ index on: `board_id`
++ index on: `pin_id`
 
 
 
